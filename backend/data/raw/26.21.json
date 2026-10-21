@@ -1,0 +1,806 @@
+{
+  "version": "26.21",
+  "release_date": "2026-10-20",
+  "raw_notes": "Worlds has begun, but time still passes for the rest of us non-professional mortals, so here we\u2019ve got 26.21. This is a pretty chunky patch, with changes to some chunks like Rammus, Sion, Nunu (& Willump), as well as to a bunch of other champions across roles who\u2019ve been on top of the game, either in presence in their role or in power. Others can have a bit more breathing room with the Worlds patch locked in, like Azir, Orianna, and Ryze. Finally, we\u2019ve been seeing Gluttonous Greaves & Hubris overperform on ranged characters in particular, so those are getting nerfed a bit, and maybe Dawncore can work its way into some more builds with buffs. Looking for more information on all things League of Legends? Check out our community-run wiki here ! Wrong patch notes? You can find the TFT patch notes here ! Prestige True Damage Know My Name Ekko, True Damage Know My Name Akali, True Damage Know My Name Qiyana, True Damage Know My Name Senna, and True Damage Know My Name Yasuo will be available October 21, 2026. Starting during Patch 26.21, replay downloads will be limited to 10 per hour. You will still be able to download your own replays, as well as replays from your friends and other players. This change is necessary to prevent large-scale abuse of downloaded replays by bad actors using vibecoded apps to scrape thousands upon thousands of replays. We opted for a time-based limit to still allow creators to make content, while preventing mass exploitative downloads. We\u2019ll continue to monitor how many replays are downloaded to ensure players have access to this important feature while preventing clear misuse. We've kept the Emperor of the Sands\u2019 mana pool pretty dry to make sure he needs to use soldier attacks properly for lane control early instead of just spamming [Q] Conquering Sands, but this is overly restrictive now that there are strong rank up incentives on his [W] Arise! We\u2019re buffing his Mana Growth so he can more freely use his abilities to contest lane. Caitlyn\u2019s been at a very high pick and ban rate for most players for months now despite adjustments to other marksmen and the bot meta, so it's time to nerf her. We have felt that her late-game scaling has been too strong for a while now, so we\u2019re moving some of her power from her eyepopping full build headshots into her early game Q damage to rebalance her power curve. Darius has moved a bit too far away from being a persistently durable damage threat that needs to be kited to more of a one shot combo playstyle. Since he has some room for power, we\u2019re giving him a slight boost so he can swing that axe more often in sustained fights. Like her best friend Caitlyn, Jinx has been similarly dominant in the meta, even with the Hurricane nerf last patch. We\u2019re slowing her roll to make it a tad harder to get her snowballing. Lee Sin has continued to be extremely popular since his adjustments to how his [W] Safeguard cooldown works with allies. While we like the extra flexibility that has given him, it's a bit too much power, so we\u2019re nerfing the cooldown a bit along with a minor bug fix to how his E reveal works against invisible enemies and another small nerf to his [R] Dragon's Rage damage. Locke\u2019s been out for long enough now that we have a better picture of where he\u2019s overly excelling and where he\u2019s falling a bit short. Some of those areas are his extremely generous mana tuning and ability to shrug off harass, and we\u2019re also refining his power curve by improving his scaling damage slightly, because he falls off a bit too fast if he\u2019s not able to close out games early. Miss Fortune has been in a relatively decent place throughout the year, but with the Hubris nerf this patch, we\u2019re looking to compensate with a couple buffs to her damage output. Our favorite huntress has been sitting at an extremely high winrate in high skill brackets, toeing the line into overpowered territory for some time now, even if she's not currently meta. Now that we\u2019re bringing down the power of some other powerful meta junglers like Lee Sin, we\u2019re giving Nidalee a minor nerf to prevent her from getting out of paw. The boy and his yeti lost some power when we nerfed Hextech Rocketbelt earlier this year so that ranged mages weren't just buying it for a dash to safety, so we\u2019re restoring some of that damage elsewhere. We\u2019re tapping up Orianna\u2019s scalings to help her chunk a bit harder with her bread-and-butter combo in the late game without giving too much additional power to her laning phase. Damage on Qiyana's Q turned out to be a lot more impactful than we anticipated, so we\u2019re partially reverting the buff we gave her back in 26.17. While Nidalee's winrate has been borderline overpowered in the high skill levels, Rammus has been rolling over pretty much everyone else, so he\u2019s getting a light nerf too, ok? After the significantly early game nerfs to Ryze in 26.19, he hasn't been rewarded enough for succeeding when he does scale, so we\u2019re buffing that. Our favorite unstoppable juggernaut is looking rather stoppable in recent patches. We\u2019re giving him some buffs to his baseline durability and rewarding him when he succeeds at using his ult to GET IN THERE rather than run away. Taliyah is one of a handful of mage junglers, and we think she can be better supported for meta diversity. We\u2019re buffing her [E] Unraveled Earth damage to make it more satisfying to land her CC combo. We're smoothing out some of the rough edges in Taric\u2019s kit to allow him to shine a bit more. Way back in the day, Taric\u2019s W was adjusted to combat the popular Master Yi + Taric funnel strats. A consequence of this was that his spells would fizzle if they were cast at the same time that his bound ally became untargetable. We believe this harsh restriction to how his abilities function is no longer necessary given the existence of Role Quests, so we're partially reverting this change so that spells now work on untargetable allies, though we are still keeping an existing exemption on [E] Dazzle for champions that disappear on screen because the gameplay is too unclear (sorry, Master Yi). Tristana\u2019s early laning has devolved a bit into \"Level 1 press [Q] and just auto attack to take complete control of the lane\", which is a pretty low gameplay and off flavor way for her to succeed. We\u2019re hitting her early [Q] attack speed so she\u2019ll have to work a bit harder before jumping on her foes. Alongside the Taric QoL changes, we\u2019re giving Twisted Fate\u2019s R the same treatment so he can reveal champs even if they\u2019re untargetable at the time of activation. In this set of changes, we\u2019re mainly looking to snipe top lane Varus, where he tends to max W, unlike the more common Q max in bot. This won't bring his [Q] Piercing Arrow back up to prior Lethality Varus levels of power, but we believe it will help a lot with our ability to tune him for bot lane. As a maxed ability, it also offers more gameplay to Varus and his opponents to interact with than some more passive damage on W. Vel\u2019Koz has been a fairly quiet pick this year, having little presence or meta impact in mid and support. We\u2019re looking to give him a little bit of help by rewarding him for landing his combos. It\u2019s time for the Glorious\u2026Devolution. It seems Viktor has evolved past the point of exploitable weaknesses, so we\u2019re opening that up a bit by making him slightly more vulnerable in early game skirmishes and across the board. Like Lee and Qiyana, Wukong has been a meta staple whirlwind of a force in the jungle for a while now. We\u2019re looking to tap down his strength in the jungle while compensating for lane Wukong. Following Sundered Sky's nerfs, we feel like Xin Zhao has room for buffs to both his AD Bruiser and AS focused builds, so we\u2019re helping out his scalings. The last changes to Yone successfully got him to start considering crit in his first item purchases, but also put him at a somewhat unsustainable power level. We are giving him a moderate nerf to bring him down a bit. Like Vel'koz, Zyra has had relatively little impact in the meta as tanks and enchanter supports have reigned supreme. We\u2019re giving Zyra a greener thumb this patch to help her combat the forces trampling over her plants. Bastion Breaker was buffed into being a bit of a generic stat stick in order to give it a proper swing in the meta. Now, we\u2019re nerfing that generic power with a QoL improvement to keep it a satisfying item in its niche. Dawncore is the enchanter capstone that isn\u2019t, and currently only Soraka picks it up. Even when other supports get to full build, they often prefer other purchases. We\u2019re buffing its AP value to make it less purely bound to Healing and Shielding. The greaves are overperforming for marksmen, even when getting very few stacks, so we\u2019re hitting it with a nerf to its cost to delay early acquisitions from getting too much value. While Hubris has been a bit weak for melee champions, it\u2019s clearly been overperforming for ranged users. We\u2019re delineating between the two now to encourage melees and disincentivize ranged users from building it. Welcome to the latest ARAM Mayhem release - \u201cJourney to Stardom\u201d. The stars have certainly come out to play as each game of Mayhem will now feature a Headliner performance that applies a unique twist to the rules of each game. Each iconic band will be playing their music while you battle, so make sure you enable your sound and turn up the volume! STAGE CREW ANNOUNCEMENT : It\u2019s taking a little longer to set up the concert stages on Butcher\u2019s Bridge and Koeshin\u2019s Crossing, so expect those maps to be unavailable in Mayhem queues for this patch but return next patch. Along with our Headliners, we have a TON of new augments for you to enjoy. With this release we\u2019ll also be removing some augments and wishing them a fond farewell. But who knows? Maybe they\u2019ll be back some day for an encore. We also have a brand new progression experience where you\u2019ll be completing missions from members K/DA, Pentakill, and other bands. Completing these missions unlocks awesome rewards like Augments, emotes, orange essence, and more! Playing games and completing missions will move you up Superstar Ranks that unlock new bands and new missions. Go from a Newbie to a Superstar performing on the Worlds stage! Silver Blue Barrier Flow of Spirit Fruitify Gift of the Drowned Hands Off The Talent Lich Brain Lonely Warrior No Mana, No Problem Sound Barrier Ultimate Recursion Gold Arcane Axiom Armored Impact BEES!!! Brass Blast CRIMSON COBALT Double Time Enchanting Butterflies Get Jinxed Heavy Is The Crown Jeweled Bracelet Recoil Salvation Sap Magic Still Here Take\u2019em Down Down Down The Boom and the Bass Tickle Monster Upgrade: Stormsurge Weapon Of Destiny Prismatic Big Shot Bouncing Bees Group Hug Mosh Monster Third Times The Harm Totentanz While we announced that Classic will be rotating out in January, that doesn\u2019t mean we\u2019re done bringing back the good old days this year. This patch we\u2019re bringing in four more ghosts from the past (or more, if you count their ultimates). We\u2019ll also have multiple champions dropping in .22 and .23, so we\u2019ve got a few more historic additions before everything\u2019s all said and done. We\u2019re also reverting all of Kassadin\u2019s nerfs this patch, so he\u2019s back to full 90% ban rate power. And Atma\u2019s Impaler is back to 2%, so for all you Metagolem enjoyers, now\u2019s your time! NEW - Mordekaiser Mordekaiser is back with his kit from 2010-2015! Would you like to eat every single possible minion wave, plus both your and your enemy\u2019s Wraith camps? Mordekaiser is the champion for you. All his abilities cost health, but damaging enemies generates a shield, so you can keep fighting no matter how low you go. And when it\u2019s time to win a fight, your ultimate can turn it into a 6v4. Beat them with their own AD Carry! NEW - Yorick Ghostman yannik cannot compete to mojo style master yu, but he can do the babushka trick to make him double the champion and unleash omen of smell and omen of battle. If that didn\u2019t make any sense to you, you missed out on an all-timer of a forum post. Yorick is back to his original version from 2011-2016, summoning ghouls with every ability he casts and cloning or temporarily reviving his teammates. If you want a quick jumpstart to playing Yorick to his frustratingly immovable best, consider maxing Omen of Famine and getting an early Chalice of Harmony so that you\u2019ll never run out of mana as you constantly drain your opponents and heal while doing so. NEW - Hecarim Hecarim was released in 2012 and hasn\u2019t changed that much over the years, only undergoing some minor mechanical updates to his Q and W. Overall, he goes fast, dives in, and has strong sustained damage while galloping alongside his foes. NEW - Lucian Lucian is the newest champion to grace League Classic, as he was released in the back half of 2013, but we couldn\u2019t release a bunch of Shadow Isles champions without having our old pal back to keep them in check. There are a few small differences to Lucian here compared to the one you may have played recently. Most notably, he has 550 attack range, which makes him an extremely potent laner. Aatrox Aatrox isn\u2019t doing so well, especially in top lane, so we\u2019re delivering some level-scaling buffs and overall tankiness buffs to help top lane more than jungle. These are buffs from 2014 and 2015, before his first minor rework in 2017. Irelia Say it with me now, \u201cBetter nerf Irelia!\u201d Indeed, she\u2019s come out too powerful, so we\u2019re here to bring her down to size. We\u2019re making her weaker by reverting some buffs from back in 2012, making her less outright durable and forcing her to rely on her high mobility and clever target selection. We\u2019re also adjusting her passive to stack with Mercury Treads like it used to, which is a nerf whenever she builds Tenacity items. Karma Karma is doing poorly, especially in support. As we want her to be viable in both of her primary roles in mid and support, we\u2019re delivering buffs especially skewed toward her low-income role. We\u2019re also delivering a large buff to Spirit Bond, as it can be rather hard to use on teammates. Kassadin Kassadin has continued to be one of the more-banned champions but at this point, it\u2019s clear he just isn\u2019t his old 90% ban rate self. So we\u2019re reverting every nerf we gave him ahead of launch. Go forth and enjoy your full power self! Make your enemies regret leaving him up! Atma's Impaler This patch we\u2019re continuing to relive the glory days by returning peak Atma\u2019s Impaler, as it hasn't had the same impact it historically used to. Welcome back to another Arena patch! This time around we're making a larger set of changes with a couple of goals. We're looking to lower the power level of some of the strongest augments and increase the power of some of the weakest, as well as reduce the sharpness of some of the \"one augment combos\" so that the champions who're able to high roll with them require a little bit of extra juice to reach their potential. We're also looking to bring some of the champion outliers in power (both high and low) closer to the center. One of the ways we're doing that is through more non-standard changes that allow players the opportunity to use their champions in different ways, and to take advantage of different augments and items. Overall, we've shifted power in ways that we hope will change up the meta a bit and provide some fresh new build options and experiences. Bel'Veth Briar Elise Ezreal Fiora Galio Gangplank Gnar Kayn Katarina Lee Sin Malzahar Milio Miss Fortune Morgana Nidalee Rengar Renata Glasc Skarner Teemo Urgot Varus Yone Yuumi Zaahen Turbo Chemtank Galeforce Night Harvester Mirage Blade Moonflair Spellblade Big Brain Castle Chroma Flux Courage of the Colossus Dawnbringer's Resolve Dual Wield Flashy Hive Mind Minionmancer Nesting Doll Rite of the Forge God Spin to Win Trueshot Prodigy As a heads up, during Patch 26.22, we\u2019ll be making changes to the Mythic Shop so that each player will start to see offerings unique to them, rather than everyone having the same selection at a given time. We're hoping this will open up the possibility in the future to allow for you to see more relevant content. In preparation for this, we\u2019ll be making some changes during 26.21 so the rotation timings of the Bi-weekly, Weekly, and Daily sections of the Mythic Shop are better aligned. Keep a close eye on the rotation timings so you don\u2019t miss anything. We\u2019ve shipped an improvement to how our patch launcher works. This improvement uses a software library that requires SSE 4.2, which results in us increasing our AMD minspec by one version. Please reference our article on minimum and recommended system requirements for more information: https://support.riotgames.com/en-us/league-of-legends/performance/minimum-and-recommended-system-requirements-league-of-legends The following skins will be released in this patch: The following chromas will be released this patch:",
+  "entities": [
+    {
+      "name": "Azir",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Growth",
+          "old_value": "40/Level",
+          "new_value": "50/Level",
+          "delta_value": 10.0,
+          "direction": "buff",
+          "tags": [
+            "mana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Caitlyn",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "60 - 100% AD (+1% AD per 1% per Crit Chance) (+1% AD per 1% Bonus Crit Damage)",
+          "new_value": "60 - 80% AD (+0.8% AD per 1% per Crit Chance) (+0.8% AD per 1% Bonus Crit Damage)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Base Damage",
+          "old_value": "50 / 90 / 130 / 170 / 210",
+          "new_value": "50 / 95 / 140 / 185 / 230",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Darius",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": "9 / 8 / 7 / 6 / 5s",
+          "new_value": "9 / 8 / 7 / 6 / 4s",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jinx",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Attack Damage",
+          "old_value": "59 + 3.25/Level",
+          "new_value": "59 + 3/Level",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Health",
+          "old_value": "630 + 105/Level",
+          "new_value": "610 + 105/Level",
+          "delta_value": -20.0,
+          "direction": "nerf",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lee Sin",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": "7s",
+          "new_value": "8s",
+          "delta_value": 1.0,
+          "direction": "nerf",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Locke",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Unused Charge Refund",
+          "old_value": "20 - 35% mana and cooldown refund",
+          "new_value": "10 - 40% mana and cooldown refund",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "cooldown",
+            "mana"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Growth",
+          "old_value": 70,
+          "new_value": 60,
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Cost",
+          "old_value": "50 / 55 / 60 / 65 / 70",
+          "new_value": "60 / 65 / 70 / 75 / 80",
+          "delta_value": 10.0,
+          "direction": "nerf",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Grey Health Store Based on Current Health",
+          "old_value": "40 - 200 (both level based)",
+          "new_value": "20 - 200",
+          "delta_value": -20.0,
+          "direction": "nerf",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Current Health Store",
+          "old_value": "150 - 450 (both level based)",
+          "new_value": "100 - 500 (+60% AP)",
+          "delta_value": -50.0,
+          "direction": "nerf",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Blink Damage",
+          "old_value": "40 / 50 / 60 / 70 / 80 (+40% AP)",
+          "new_value": "40 / 55 / 70 / 85 / 100 (+50% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "mobility",
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Miss Fortune",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "70 / 100 / 130 / 160 / 190 (+120% AP)",
+          "new_value": "90 / 120 / 150 / 180 / 210 (+120% AP)",
+          "delta_value": 20.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Critical Strike Damage",
+          "old_value": "130% (+0.3% per 1% Bonus Crit Damage)",
+          "new_value": "145% (+0.45% per 1% Bonus Crit Damage)",
+          "delta_value": 15.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nidalee",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "55 / 88.75 / 122.5 / 156.25 / 190 (+50% bonus AD) (+30% AP)",
+          "new_value": "50 / 80 / 110 / 140 / 170 (+50% bonus AD) (+30% AP)",
+          "delta_value": -5.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Attack Speed",
+          "old_value": "30 / 40 / 50 / 60 / 70%",
+          "new_value": "20 / 30 / 40 / 50 / 60%",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "mobility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nunu & Willump",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Maximum Damage",
+          "old_value": "625 / 925 / 1275 (+300% AP)",
+          "new_value": "750 / 11/00 / 14/50 (+300% AP)",
+          "delta_value": 125.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Orianna",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "60 / 90 / 120 / 150 / 180 (+55% AP)",
+          "new_value": "60 / 90 / 120 / 150 / 180 (+60% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "70 / 110 / 150 / 190 / 230 (+80% AP)",
+          "new_value": "70 / 110 / 150 / 190 / 230 (+85% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Qiyana",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "80 / 110 / 140 / 170 / 200 (+90% bonus AD)",
+          "new_value": "70 / 100 / 130 / 160 / 190 (+90% bonus AD)",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rammus",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Bonus Armor",
+          "old_value": "27 / 32 / 37 / 42 / 47 (+30 - 60% Armor)",
+          "new_value": "25 / 30 / 35 / 40 / 45 (+30 - 50% Armor)",
+          "delta_value": -2.0,
+          "direction": "nerf",
+          "tags": [
+            "durability"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Bonus Magic Resistance",
+          "old_value": "20 / 25 / 30 / 35 / 40 (+30 - 60% Magic Resistance)",
+          "new_value": "20 / 25 / 30 / 35 / 40 (+30 - 50% Magic Resistance)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ryze",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Flux Bonus Damage",
+          "old_value": "15% / 40% / 65% / 90% increased damage",
+          "new_value": "10% / 40% / 70% / 100% increased damage",
+          "delta_value": -5.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Bonus Move Speed",
+          "old_value": "28% / 32% / 36% / 40% / 44%",
+          "new_value": "30% / 35% / 40% / 45% / 50%",
+          "delta_value": 2.0,
+          "direction": "buff",
+          "tags": [
+            "mobility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sion",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Health",
+          "old_value": "655 + 87/Level",
+          "new_value": "655 + 95/Level",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Damage Increase over the First 3s of Channeling",
+          "old_value": "+0 - 166.67% Base Damage, 0 - 100% Ratio Damage",
+          "new_value": "+0 - 200%",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Taliyah",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "60 / 105 / 150 / 195 / 240 (+60% AP)",
+          "new_value": "70 / 115 / 160 / 205 / 250 (+70% AP)",
+          "delta_value": 10.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Detonation Damage",
+          "old_value": "25 / 40 / 55 / 70 / 85 (+30% AP)",
+          "new_value": "30 / 45 / 60 / 75 / 90 (+30% AP)",
+          "delta_value": 5.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Taric",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Tristana",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Attack Speed",
+          "old_value": "60 / 75 / 90 / 105 / 120%",
+          "new_value": "40 / 60 / 80 / 100 / 120%",
+          "delta_value": -20.0,
+          "direction": "nerf",
+          "tags": [
+            "mobility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Twisted Fate",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Varus",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage Calculation",
+          "old_value": "Max Damage scaling, 53.33 - 240 (+80% bonus AD) to 80 - 360 (+120% bonus AD)",
+          "new_value": "Min Damage scaling, 50 - 230 (+80% bonus AD) to 85 - 391 (+136% bonus AD)",
+          "delta_value": -3.3299999999999983,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Damage Increase over Channel Time",
+          "old_value": "Up to 50%",
+          "new_value": "Up to 70%",
+          "delta_value": 20.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "On-Hit Damage",
+          "old_value": "4 / 13 / 22 / 31 / 40 (+15% bonus AD) (+25% AP)",
+          "new_value": "4 / 10 / 16 / 22 / 28 (+20% bonus AD) (+30% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Per Stack Damage",
+          "old_value": "3 - 5% (+1.3% per 100 AP) Target Maximum Health",
+          "new_value": "2.5 - 4.5% (+1.4% per 100 AP) Target Maximum Health",
+          "delta_value": -0.5,
+          "direction": "nerf",
+          "tags": [
+            "burst",
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Active Missing Health Damage",
+          "old_value": "6 - 14%, increased by up to 50% based on Q Channel",
+          "new_value": "6 - 10%, increased by up to 70% based on Q Channel",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst",
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "cooldown",
+          "stat_name": "Basic Ability Cooldown Refund",
+          "old_value": "13% per stack, increased by up to 50% based on Q Channel",
+          "new_value": "11%, increased by up to 70% based on Q Channel",
+          "delta_value": -2.0,
+          "direction": "buff",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vel'Koz",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "35 - 180 (+60% AP)",
+          "new_value": "35 - 205 (+65% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Viktor",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Move Speed",
+          "old_value": 335,
+          "new_value": 330,
+          "delta_value": -5.0,
+          "direction": "nerf",
+          "tags": [
+            "mobility"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Shield",
+          "old_value": "40 - 140 (based on level) (+25% AP)",
+          "new_value": "30 - 130 (+20% AP)",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "sustain"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wukong",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Health Regeneration",
+          "old_value": "3.5 + 0.65/Level",
+          "new_value": "5.5 + 0.65/Level",
+          "delta_value": 2.0,
+          "direction": "buff",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Armor per Stack",
+          "old_value": "6 - 10 (based on Champion Level)",
+          "new_value": "4.5 - 10 (based on Champion Level)",
+          "delta_value": -1.5,
+          "direction": "nerf",
+          "tags": [
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xin Zhao",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage per Strike",
+          "old_value": "15 / 30 / 45 / 60 / 75 (+40% bonus AD)",
+          "new_value": "15 / 30 / 45 / 60 / 75 (+45% bonus AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Attack Speed Scaling",
+          "old_value": "1% per 5% bonus Attack Speed from permanent sources",
+          "new_value": "1% per 4% bonus Attack Speed from permanent sources",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "mobility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yone",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "25 / 50 / 75 / 100 / 125 (+110% AD)",
+          "new_value": "25 / 50 / 75 / 100 / 125 (+105% AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zyra",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "cooldown",
+          "stat_name": "Seed Ammo Cooldown",
+          "old_value": "18 / 16 / 14 / 12 / 10s",
+          "new_value": "16 / 14.5 / 13 / 11.5 / 10s",
+          "delta_value": -2.0,
+          "direction": "buff",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bastion Breaker",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Lethality",
+          "old_value": 22,
+          "new_value": 18,
+          "delta_value": -4.0,
+          "direction": "nerf",
+          "tags": []
+        },
+        {
+          "category": "damage",
+          "stat_name": "Shaped Charge Damage",
+          "old_value": "50 Melee + 1.5/Lethality / 25 Ranged + 0.75/Lethality",
+          "new_value": "40 Melee + 1.5/Lethality / 20 Ranged + 0.75/Lethality",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "scaling",
+          "stat_name": "Sabotage Duration",
+          "old_value": "90s",
+          "new_value": "Infinite",
+          "delta_value": null,
+          "direction": "adjustment",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Dawncore",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Ability Power per 100% Base Mana Regeneration",
+          "old_value": 10,
+          "new_value": 15,
+          "delta_value": 5.0,
+          "direction": "buff",
+          "tags": [
+            "mana",
+            "sustain"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gluttonous Greaves",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "cost",
+          "stat_name": "Total Cost",
+          "old_value": "1000g",
+          "new_value": "1100g",
+          "delta_value": 100.0,
+          "direction": "nerf",
+          "tags": [
+            "mana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hubris",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Base Bonus Attack Damage",
+          "old_value": 12,
+          "new_value": "15 Melee / 10 Ranged",
+          "delta_value": 3.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Bonus Attack Damage per Stack",
+          "old_value": 3,
+          "new_value": "3 Melee / 2 Ranged",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Headliners",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Classic",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Mythic Shop Update",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    }
+  ]
+}
