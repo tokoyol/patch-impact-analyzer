@@ -1,0 +1,552 @@
+{
+  "version": "26.22",
+  "release_date": "2026-11-03",
+  "raw_notes": "I\u2019m a game designer, and I like to give you content // got some balance changes here, to help you with Mayhem\u2019s event. / got some buffs and some nerfs for our stuff to meet intent // I'mma develop this game, I'm a game designer Hope you\u2019ve all been enjoying the latest ARAM Mayhem release - \u201cJourney to Stardom\u201d! We\u2019ve got quite a few changes to augments and fixes to bugs there, and on Summoner\u2019s Rift we have another round of buffs to some pro suppressed champions like Corki & Rumble, some nerfs to some of our most-banned champions like Locke & Yasuo, and adjustments to make Doran\u2019s Bow & Gluttonous Greaves less of the build for ADCs. For full details, check out below! Looking for more information on all things League of Legends? Check out our community-run wiki here ! Wrong patch notes? You can find the TFT patch notes here ! Hooray! TFT is all grown up! They\u2019re officially moving to their own standalone client starting on November 4th, 2026. To accommodate their new home, you can expect this patch to be larger than usual. We are making sure that it\u2019s as easy as clicking a button to swap between League of Legends and Teamfight Tactics whenever you want. Despite this upcoming separation, all existing Teamfight Tactics cosmetics will remain usable in League. The first batch of TFT-only Little Legends will arrive on December 1st, with December 15th marking the date of full separation for TFT cosmetics including emotes and icons. In a future patch, we'll be adding the option to fully opt out of TFT downloads in League patches. To make this possible, 26.22 will be a larger download than usual. For more information, read more here and we\u2019ll see (some of) you on the Convergence! The majority of Aurelion Sol players have made it pretty clear that they would much rather rank up his Singularity (E) second over his Astral Flight (W) even though it\u2019s a much weaker second max. We agree that his (E) is a very cool signature spell, so we\u2019re giving him a buff there to help make doing the intuitive fun thing the right thing. We were cautious about Corki\u2019s power level going into Worlds, but now (like Azir and Orianna), he has some more space to be better for everyone. Big One Damage : 180 / 340 / 500 (+170% bonus AD) \u21d2 200 / 380 / 560 (+180% bonus AD) We've seen Kayle's relevance decrease steadily from earlier this year as the game\u2019s moved past the top lane shake up from role quests. We\u2019re giving her a small bump to help out her early laning since we believe that top lane could use some more scaling options. While Locke's performance in general is within reason, he's proven to be a much deeper champion than we initially expected and players who have reached that level of Locke play have shown him to still be clearly too strong, especially early game. Maximum Stack Damage : 75.6 / 109.2 / 142.8 / 176.4 / 210 \u21d2 63 / 92.4 / 121.8 / 151.2 / 180.6 Maokai has remained a very still tree this year, and has been almost entirely stuck in support. We\u2019re buffing him in a way that helps out his top and jungle more. This patch, Mel is getting a midscope adjustment. You can read more about it here. For the spark notes version, she is having some power moved from early game to scaling, her W is being reworked into an Area-of-Effect missile destruction that retaliates rather than reflects effects, and her Q and R are getting adjustments to lower their cooldowns later on in the game so she can stack her passive to ever higher amounts. After a series of nerfs earlier this year, Naafiri has largely fallen out of mid lane entirely and has been pretty mediocre in the jungle. We\u2019re giving her a buff that should primarily help out her mid, bringing her role power closer to parity. Similar to Corki, Rumble was tuned for pro play. This change should help out the average rumble a bit more than pros when they catch back up to the patch cycle. Maximum Damage Ability Power Ratio : 175% AP \u21d2 200% AP Along with Maokai, Shen jungle has been pushed too far out of the meta. We were watching to see if some of the previous patches\u2019 changes to help jungle tanks would bring him back up, but now we\u2019re confident we can just buff him . Our buffs a few patches ago landed a bit softer than we expected, but he\u2019s ended up with a good balance between his Crit and Caster builds, so we\u2019re giving him a more generic buff this time. We also expect the Doran\u2019s Bow nerf in this patch to help him out a bit. Despite our prior nerf, Thresh has remained at the very top of the support pecking order for top tier players, so it\u2019s time for another. Last patch's nerf to Viktor hit him harder than we expected - but we are happy about the impact it had on his early game bullying, so we are buffing him back in scaling. We were on the fence last patch with whether Yasuo would also need a nerf like Yone, but he's also continued growing in winrate as players migrate to crit builds and banrate reflecting that so he's getting the same treatment. Zaahen is living up to his scaling fantasies, but hasn\u2019t had enough to do in lane. This should make his early scrapping and skirmishing much more satisfying. We\u2019re nerfing Doran's Bow by a minor amount, as it\u2019s settled into a spot that is slightly but clearly too strong, resulting in marksmen that we expect to be leaning towards Doran's Blade instead being almost purely Doran's Bow users. Overlord's should be one of the premier juggernaut capstone items, but outside of Sett hasn't been able to carry enough power to justify greeding for. We are adjusting Overlords in a way that should be a net buff for most other users while hopefully not ballooning its power level too far on Sett, who benefits the most from the Retribution passive because of synergy with his Haymaker (W). Retribution : +0 - 12% total AD, based on % Missing Health \u21d2 +0 - 10% total AD, based on % Missing Health Hello Superstars! This patch, we\u2019re lowering the power of some new augments on the scene, buffing some survivability augments, and fixing a bunch of bugs. We\u2019ve been monitoring the explosiveness of combat in the new update and want to alleviate some of the more frustrating situations. Fighters have become exceptionally good at closing out games and poke dominates early in the most recent update while tanks have been struggling. We\u2019re aiming to bring down the power of some of the augments that have been making tanks feel so fragile like Take \u2018Em Down Down Down and Weapon of Destiny. We\u2019re also bringing up the power of survivability augments like Soul Eater and Stay Resolute. We're looking at overall burst and game pacing right now to make sure things don\u2019t feel too snowbally. The stage crews have also finished setting up on Butcher\u2019s Bridge and Koeshin\u2019s Crossing so both of those maps will be back in the rotation with Headliner performances. With Worlds in full swing, the last page of the Journey to Stardom is now accessible. Complete all the missions and make your way to the Worlds stage to earn all the rewards! Two new augments are also joining the fray including one based on a classic World\u2019s Anthem that\u2019ll definitely make your enemies remember you. As always, thank you for playing and for all your feedback! Hecarim Armored Impact BEES!!! Brass Blast Crimson Cobalt One Hit Wonder Ravenous Bind RISE! Squishy Slappy Grab Soul Eater Stay Resolute Take 'Em Down Down Down Titan\u2019s Resolve Weapon of Destiny Our penultimate content patch arrives with three new old champions to play. Up first, winner of Council Vote #2, Volibear! Run down your enemies, fear nearby minions, and take a bite out of crime. Swain also makes his re-entrance, full of bird-fueled mayhem. And finally, Elise, while not particularly different, has a lot of single-target damage with which to lay waste to her opposition. We\u2019ve also got a bigger balance patch than usual, taking aim at some of the game\u2019s largest outliers on both the top and bottom end. Yes, Janna, your time has come. NEW - Volibear This version of Volibear was active from 2011 to 2018, before his E got the knock-back and anti-dash synergy. He\u2019s a tanky melee fighter who excels in sustained combat before finally dealing a significant burst of damage to low-health enemies. NEW - Swain This version of Swain was active from 2010-2016, where he received a minor rework. If you never experienced the glory of the Laser Bird, now is your time! NEW - Elise Elise hasn\u2019t changed too much over the years, but this older version put a lot more power into her Q spells. She is seriously bursty and an incredibly potent top laner with all her health-based damage. Make sure to stack some magic pen! Aatrox We didn\u2019t update Aatrox\u2019s passive cooldown properly in the last patch and an unrelated bug slipped in that prevented him from doing anything with his ultimate-empowered attacks. We fixed the auto-attack bug with a day-1 micropatch but the cooldown change was tooltip only until now. Amumu With bug fixes and balance changes combined, Amumu has wound up as one of the game\u2019s strongest junglers. We\u2019re here to tap him back down to where a straightforward fast-farming jungler is meant to rest. We\u2019re reverting some of our earlier buffs and pulling another one from history to bring down his team-wiping AoE power. Evelynn Evelynn has fallen off as time went on and now looks like one of the weaker junglers, so we\u2019re here to give her a boost. We\u2019re undoing her Hate Spike damage nerf to ensure she can keep up with everyone else. Ezreal AP Ezreal has never quite hit the mark so it\u2019s time for buffs. As AD Ezreal is doing just fine, we\u2019re delivering simple AP ratio buffs and playing up his healer alternate playstyle since it\u2019s so unique to this version of the champion. Fiddlesticks Fiddlesticks, like any good scarecrow, is outstanding in his field. Well, fields. He\u2019s a great jungler and support, so we\u2019re going to prune some power from both. With how much his E\u2019s mana cost goes up with rank, we want to make sure ranking it is valuable, but he otherwise outputs too much damage too quickly. Gangplank Gangplank is still one of the game\u2019s weakest top laners and junglers, so we\u2019re back for more buffs. While some of these may feel a little scattershot, they\u2019re all period-accurate buffs and reverted-nerfs from before his subsequent 2015 rework. The only novel changes here are to his base stats, where we hope to make him more resilient and allow him to play bruiser builds in addition to crit burst. Janna Janna has been an extreme top performer for a while so it\u2019s time to bring her down to size. We aim to keep her global passive intact, but want to make sure it\u2019s not so dominant that it crushes other lanes' interactions. Mordekaiser Mordekaiser had a few bugs when he came out last patch, and while we fixed many of them in a micropatch, some of them took a while. Here\u2019s a full recounting of bugfixes from our micropatches and the ones coming out today. Nami Nami didn\u2019t make the cut for buffs in her initial patch but as time has gone on, she\u2019s floundering. She doesn\u2019t have any historical buffs or nerfs to key into before the Preseason Four support update, so we\u2019re creating some novel changes. In the interest of experimentation, we\u2019re playing up her ability to deal a lot of damage if she can land everything and optimize for it. And hey, how about Mid Nami? Olaf Olaf hasn\u2019t quite kept up with other top laners or junglers so we want to play up his strong sustained damage. As with most of our balance changes, we\u2019re digging up changes from his 2011 and 2012 history. Rammus Rammus is the third of the top-performing junglers, so we\u2019re digging up his past to bring him down to size. The armor nerf should do most of the heavy lifting here, as it impacts both his attack damage and W return damage. Health and Mana Potions Shushei\u2019s Mana Jug Statikk Shiv Wit\u2019s End Hey folks! We made a mistake on the configuration of this act\u2019s Classic Pass, and this made progress to acquire Classic Pass tokens slower than intended. We\u2019ve corrected the issue, and are additionally buffing per-game token grants by 50% for the remainder of Classic\u2019s run. The following skins will be released in this patch: The following chromas will be released this patch:",
+  "entities": [
+    {
+      "name": "Aurelion Sol",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Total Magic Damage",
+          "old_value": "50 / 75 / 100 / 125 / 150 (+60% AP) over 5s",
+          "new_value": "50 / 80 / 110 / 140 / 170 (+60 / 65 / 70 / 75 / 80% AP) over 5s",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Corki",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "90 / 170 / 250 (+85% bonus AD)",
+          "new_value": "100 / 190 / 280 (+90% bonus AD)",
+          "delta_value": 10.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Big One Damage",
+          "old_value": "180 / 340 / 500 (+170% bonus AD)",
+          "new_value": "200 / 380 / 560 (+180% bonus AD)",
+          "delta_value": 20.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kayle",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": "12 / 11 / 10 / 9 / 8s",
+          "new_value": "10 / 9.5 / 9 / 8.5 / 8s",
+          "delta_value": -2.0,
+          "direction": "buff",
+          "tags": [
+            "cooldown"
+          ]
+        },
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": "160 / 120 / 80s",
+          "new_value": "140 / 110 / 80s",
+          "delta_value": -20.0,
+          "direction": "buff",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Locke",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Stack Bonus Damage",
+          "old_value": "18 / 26 / 34 / 42 / 50",
+          "new_value": "15 / 22 / 29 / 36 / 43",
+          "delta_value": -3.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Maximum Stack Damage",
+          "old_value": "75.6 / 109.2 / 142.8 / 176.4 / 210",
+          "new_value": "63 / 92.4 / 121.8 / 151.2 / 180.6",
+          "delta_value": -12.599999999999994,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "scaling",
+          "stat_name": "Duration",
+          "old_value": "6s",
+          "new_value": "5s",
+          "delta_value": -1.0,
+          "direction": "nerf",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Maokai",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "75 / 120 / 165 / 210 / 255 (+2 / 2.5 / 3 / 3.5 / 4% Target Maximum Health) (+50% AP)",
+          "new_value": "75 / 120 / 165 / 210 / 255 (+2.5 / 3 / 3.5 / 4 / 4.5% Target Maximum Health) (+50% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst",
+            "sustain",
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mel",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Health",
+          "old_value": "640 + 99/Level",
+          "new_value": "590 + 107/Level",
+          "delta_value": -50.0,
+          "direction": "nerf",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Mana",
+          "old_value": "480 + 28/Level",
+          "new_value": "455 + 38/Level",
+          "delta_value": -25.0,
+          "direction": "nerf",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "AR",
+          "old_value": "+5.2/Level",
+          "new_value": "+5.4/Level",
+          "delta_value": 0.20000000000000018,
+          "direction": "buff",
+          "tags": []
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "AD",
+          "old_value": "54 + 3.3/Level",
+          "new_value": "52 + 3.3/Level",
+          "delta_value": -2.0,
+          "direction": "nerf",
+          "tags": []
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "AS",
+          "old_value": "2.5%/Level",
+          "new_value": "2.75%/Level",
+          "delta_value": 0.25,
+          "direction": "buff",
+          "tags": []
+        },
+        {
+          "category": "damage",
+          "stat_name": "Bonus Damage Per Bolt",
+          "old_value": "8 - 30 (+4% AP)",
+          "new_value": "4 - 30 (+4% AP)",
+          "delta_value": -4.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "First Stack Damage Against Minions",
+          "old_value": "50% Less",
+          "new_value": "45% Less",
+          "delta_value": -5.0,
+          "direction": "nerf",
+          "tags": [
+            "burst",
+            "waveclear"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "First Hit Damage",
+          "old_value": "60 / 85 / 110 / 135 / 160 (+55% AP)",
+          "new_value": "60 (+25% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Multi-Hit Damage",
+          "old_value": "5 / 7 / 9 / 11 / 13 (+5% AP)",
+          "new_value": "5 / 10 / 15 / 20 / 25 (+8% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Total Damage",
+          "old_value": "85 - 277 (+80 - 100% AP)",
+          "new_value": "85 - 285 (+65 - 97% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Cost",
+          "old_value": "70 / 75 / 80 / 85 / 90",
+          "new_value": "60 / 65 / 70 / 75 / 80",
+          "delta_value": -10.0,
+          "direction": "buff",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Missile Speed",
+          "old_value": 3800,
+          "new_value": "3200 (takes .047s longer to travel to max range)",
+          "delta_value": -600.0,
+          "direction": "nerf",
+          "tags": [
+            "mobility"
+          ]
+        },
+        {
+          "category": "scaling",
+          "stat_name": "Root Duration",
+          "old_value": "1.5 seconds",
+          "new_value": "[0.8 - 1.6] / [0.85 - 1.75] / [0.9 - 1.9] / [0.95 - 2.05] / [1.0 - 2.2] seconds, increasing with distance",
+          "delta_value": -0.7,
+          "direction": "nerf",
+          "tags": [
+            "cc"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Slow Amount",
+          "old_value": "30%",
+          "new_value": "20 / 25 / 30 / 35 / 40%",
+          "delta_value": -10.0,
+          "direction": "nerf",
+          "tags": [
+            "cc"
+          ]
+        },
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Cost",
+          "old_value": "50 / 60 / 70 / 80 / 90",
+          "new_value": "40 / 50 / 60 / 70 / 80",
+          "delta_value": -10.0,
+          "direction": "buff",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": "120 / 100 / 80 seconds",
+          "new_value": "120 / 90 / 60 seconds",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Naafiri",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Heal",
+          "old_value": "45 / 60 / 75 / 90 / 105 (+40% bonus AD)",
+          "new_value": "55 / 70 / 85 / 100 / 115 (+45% bonus AD)",
+          "delta_value": 10.0,
+          "direction": "buff",
+          "tags": [
+            "sustain"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Bonus Attack Damage",
+          "old_value": "20%",
+          "new_value": "22%",
+          "delta_value": 2.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rumble",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage per Second",
+          "old_value": "120 / 200 / 280 (+35% AP)",
+          "new_value": "(+40% AP)",
+          "delta_value": -80.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Maximum Damage Ability Power Ratio",
+          "old_value": "175% AP",
+          "new_value": "200% AP",
+          "delta_value": 25.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shen",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Monster Damage Modifier",
+          "old_value": "100 / 125 / 150 / 175 / 200",
+          "new_value": "120 / 140 / 160 / 180 / 200",
+          "delta_value": 20.0,
+          "direction": "buff",
+          "tags": [
+            "burst",
+            "jungle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smolder",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Explosion Damage",
+          "old_value": "10 / 35 / 60 / 85 / 110 (+50% bonus AD) (+80% AP)",
+          "new_value": "25 / 50 / 75 / 100 / 125 (+50% bonus AD) (+80% AP)",
+          "delta_value": 15.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thresh",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Attack Damage",
+          "old_value": 56,
+          "new_value": 54,
+          "delta_value": -2.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "250 / 400 / 550 (+100% AP)",
+          "new_value": "200 / 350 / 500 (+100% AP)",
+          "delta_value": -50.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Viktor",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Health Growth",
+          "old_value": "100/Level",
+          "new_value": "105/Level",
+          "delta_value": 5.0,
+          "direction": "buff",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Conjure Damage",
+          "old_value": "100 / 175 / 250 (+50% AP)",
+          "new_value": "100 / 175 / 250 (+60% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yasuo",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "20 / 45 / 70 / 95 / 120 (+105% total AD)",
+          "new_value": "20 / 45 / 70 / 95 / 120 (+100% total AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zaahen",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Doran's Bow",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Attack Damage",
+          "old_value": 8,
+          "new_value": 7,
+          "delta_value": -1.0,
+          "direction": "nerf",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Overlord's Bloodmail",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Attack Damage",
+          "old_value": 30,
+          "new_value": 40,
+          "delta_value": 10.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Retribution",
+          "old_value": "+0 - 12% total AD, based on % Missing Health",
+          "new_value": "+0 - 10% total AD, based on % Missing Health",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Pass Progress",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": []
+    }
+  ]
+}
