@@ -1,0 +1,428 @@
+{
+  "version": "26.23",
+  "release_date": "2026-11-17",
+  "raw_notes": "DJ Sona music fixes, some deliciously delectable skins, and the Winter Rift is back?! You must be on Santa Braum's nice list this year (we certainly are not). Welcome to Patch 26.23! Team Voice is coming to NA and OCE for tests, so give it a try if you want and let us know how it's performing. In gameplay changes land, we've got a bunch of changes to help out some champions who've been kept in some level of pro prison throughout the year. For Mayhem we have four new headliners joining the stage, we're giving turrets some experimental protection, and we have some boots to tanks, who have been struggling in the current set, alongside some balance changes, of course. Arena is also getting some light balance changes this patch. Looking for more information on all things League of Legends? Check out our community-run wiki here ! Wrong patch notes? You can find the TFT patch notes here ! Cafe Cuties Neeko, Cafe Cuties Zoe, and DJ Sona Ultimate Remix will be available November 18, 2026. Team Voice Chat is coming to League this patch in North America and Oceania! It'll be enabled shortly after the patch goes live. We'll roll out to additional regions in future patches as we gain confidence in moderation capabilities and the overall quality of the experience. Sprinting down the Rift, With the full team on the way, Past those wards we fly, To make a great outplay\u2014Yay! Jungle's smiting creeps, Wait that's my cannon, Time to open chat, \"Can we FF15?\"\u2014AFK! It's winter in the northern hemisphere (though it sure doesn't feel like it in LA) and that means the Winter Map's back, y'all! To celebrate the return of the Winter Map, all winter legacy skins will be purchasable in the Shop once patch 26.23 goes live. Those skins will remain in the Shop through the Winter Map being on early next year, so grab \u2018em while you can! We'll also have a new batch of winter-themed skins coming in Patch 26.24, in case you want a little more festivity. Annie has been underperforming a bit for a while now for the average player, so we're looking to give a little more fire-power and also help support her burning Tibbers build. Hello again, bird gang. We've been keeping an eye on Azir's performance as he shifts from PTA to Lethal Tempo usage. His buffs from 26.21 landed a little lower than expected, so we're giving him a little more love. Note that the attack range increase does not impact his attack range with soldiers\u2014only when he's stuck with his own basic attacks! Bard has been in a pretty weak state after pro focused nerfs earlier this year, and has stopped building AP entirely. So, we're giving him a little boost to his Q base damage and ratio. Ezreal has been underperforming at most ranks this entire year, despite still being very meta in pro play. Now that we are in the post pro play season, we're giving him a few buffs to help him succeed more in your games at home. Galio's been a bit weak lately, and we want to take the time to buff him, especially to help out his weaker AP bruiser-y builds rather than only helping his current heavy AP one. Like Ezreal, Gnar may be a top pick for pros, but he hasn't been performing as well in the rest of skill brackets, so we're giving his throwing arm a buff to give him a helping hand. / Boulder Toss K'Sante is another staple in pro play at Worlds, but he isn't nearly as performant for everyone else, especially in late game where he falls off a cliff unlike most tanks. LeBlanc's damage is sitting a little too high, especially on her very dependable Q, so we're tamping down her scaling ratio to make her less oppressive, especially when snowballing. We've been keeping an eye on Master Yi for a few patches as the buffs, his Q Cooldown Refund, QoL adjustments, and jungle meta changes have settled. We think he's still a bit strong, and are tapping him down in a way that should mostly impact his crit build which has become his dominant play style, rather than his on-hit. Mel's rework has landed directionally as we hoped as a moderate buff without affecting her ban rate. She's still a bit weaker than a standard champion and could use a little more firepower, so we're giving a little more strength to her Q and W. Syndra's stun feels a bit too available, so we're making it both more costly and higher cooldown early. These changes are also designed to make sure we're not pushing her into further reliance on high haste builds, and curb the ability to avoid mana investment. We made a small error in Vel'Koz's math. He is very displeased with us. This won't have any realistic impact on his power level. Now that the pro season is over, we want to give Vi a little more strength to boost her numbers in the rest of the ladder. Voltaic has been a bit too dominant as both an all-in and a poke lethality item. All-inning power is of higher importance to assassin functionality than the raw poke it's providing, so we're tuning down its trigger damage. NEW - Talon This Talon existed from 2011-2016 and was a much more straightforward burst assassin. He's to a targeted blink, a silence, and does not constantly front-flip over walls. He still deals a lot of damage, though. NEW - Udyr From 2009 to 2022 this version of Udyr roamed the rift, but for only a short amount of time did he do so with Innervating Locket. Don't worry, Locket is back, so you should buy it and receive your free wins. You should typically build him as an AD-stacker for Tiger Stance or a tanky front-line machine with Phoenix Stance. NEW - Urgot Urgot initially existed in this form from 2010-2017. Did you know that in the long past, there was an English-language community post talking about the future Urgot rework and mentioned a \"Light\" and \"Dark\" form as well as \"Shotgun knees.\" I'm pretty sure that's why the 2017 Urgot rework has shotgun knees, but who's to say? He's somewhat of an AD juggernaut. Manamune is very useful, as are tanky items like Frozen Heart, since his ultimate will place him right inside of the enemy team comp. Please don't swap in the enemy Alistar; it might lose you a game at WCG 2010. NEW - Xerath This Xerath version did not last long, only existing from 2011-2014, but has a unique playstyle of becoming a siege tank, blasting enemies from far away while rooting himself in place. He's an AP artillery mage through and through. Bug Fixes We're back with more content and balance changes for ARAM Mayhem! Four new Headliners are hitting the stage, bringing new ways to play. Whether you're looking for a second chance at life with Arcade, protecting your team with La Ilusion, getting rich with Debonair, or finding the perfect Augment with Maestro, we're excited for you to enjoy the show. We've also been keeping an eye on how the new set is playing out and listening to your feedback. Turrets have been falling a little too quickly, barely slowing down enemies and buying little-to-no time for their teams. We're experimenting with turret playing and increasing their defenses so games don't end in a blink. Tanks have had a particularly tough time keeping up with the chaos, so we're introducing four new tank-focused Augments to help our beefier champions stay in the fight. We're also making another round of champion balance adjustments to give some struggling picks a helping hand while bringing down a few overperformers. Finally, we're dialing back Bouncing Bees and Boom and the Bass, which have been putting out a little more damage than we'd like. As always, thank you for playing and keep the feedback coming! Brand Ekko Gwen Jax Lux Sivir Yasuo Yone Zaahen Ziggs NEW Fortified Gain 20 Armor, then increase your bonus Armor by 25%. NEW Mystic Guard Gain 20 Magic Resist, then increase your bonus Magic Resist by 25%. NEW Slime Time Every few seconds, Autocast a burst of slime from your body, dealing magic damage to nearby enemies. If you hit a champion, secrete a blob that heals you when walked over. NEW Steadfaster presence Gain bonus Armor, Magic Resist, and Tenacity. This bonus increases when you're below 40% maximum Health. Boom and the Bass Bouncing Bees Salvation NEW Arcade Collect Tokens by getting Takedowns. Cash in 4 Tokens to revive while dead. NEW Debonair Augments grant additional gold. NEW La Ilusion Allies drop a candle on death. Pick it up to shield yourself and nearby allies. NEW Maestro Allows you to choose from 4 Augments. True Damage Superfans Turret Plating Turrets in Mayhem now have 120 Armor and 120 Magic Resistance, and no longer have their resists lowered as the game goes on. Outer and inhibitor Mayhem turrets now have Turret Plating. Plating separates the health bar into thirds, with destroyed plates giving 100g split among the team nearby. On plate destruction, the tower gets a Bulwark buff that grants 60-80 resists per nearby champion. Kalista We have a set of balance changes coming to Arena this patch as well, nerfing some of the strongest or most meta dominant champions, and buffing weaker ones and alternative play options (like AP Bel'veth and Tristana or Q Nuke Lulu)! We've also changed up some of the items to make sure that those of you interested in theorycrafting unique builds have some perplexing new options! Annie Note - Annie has non-Arena balance changes above that she will inherit! Her bear healthbar is gaining health per level and a bonus health ratio. Tibber's auto attacks are already modified in Arena, so that change is not carried over into Arena. Azir Note - Azir has non-Arena balance changes above that he will inherit! His base attack range specifically is increasing from 525 to 550. His on hit modifier on his W is already modified in Arena to 100%, so that will not carry over into Arena. Bel'Veth Braum Cho'Gath Kayn (Rhaast) Lulu Nami Seraphine Skarner Sona Taric Tristana Vayne Vladimir Yorick Diadem of Songs Iceborn Gauntlet Nashor's Tooth Perplexity Runecarver Turbo Chemtank Arena Global Buff The replay download limit has been changed from 10 per hour to 50 per day. A few patches ago we instituted a download limit on replays to prevent large-scale abuse of downloaded replays by bad actors using vibecoded apps to scrape thousands upon thousands of replays. We opted for a time-based limit to still allow creators to make content, while preventing mass exploitative downloads. In order to make replays more accessible for community members that need them while still reducing risk to game integrity, we're shifting to a daily limit. We're updating DJ Sona's interactive music to get it more in-line with her original release. The music implementation from the original 2015 version was very resource intensive, and wasn't sustainable long-term. Which is why we released an optimization in 2018. But, since then we've made a variety of changes to how we implement music systems in League, and we've improved our optimization methods. Along with the Mythic Variant release, we're updating existing DJ Sona that, while not a 1:1 recreation of the original release, captures the intentions of the original music system. This will add the following features: We're excited to share that this time, we're collaborating with a renowned American electronic music producer and DJ: underscores to bring Sona to the stage collaborating with True Damage, KDA, and Heartsteel. The following skins will be released in this patch: The following chromas will be released this patch:",
+  "entities": [
+    {
+      "name": "Annie",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Tibbers Health",
+          "old_value": "1150 - 3500 (Scaling with Champion Level) (+50% AP)",
+          "new_value": "1275 - 4000 (Scaling with Champion Level) (+50% AP) (+150% Bonus HP)",
+          "delta_value": 125.0,
+          "direction": "buff",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Tibbers Aura Damage per Second",
+          "old_value": "8 / 12 / 16 (+4% AP)",
+          "new_value": "10 / 15 / 20 (+4% AP)",
+          "delta_value": 2.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Tibbers Attack Damage",
+          "old_value": "30 / 45 / 60 (+10% AP)",
+          "new_value": "30 / 50 / 70 (+10% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Azir",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Attack Range",
+          "old_value": 525,
+          "new_value": 550,
+          "delta_value": 25.0,
+          "direction": "buff",
+          "tags": []
+        },
+        {
+          "category": "damage",
+          "stat_name": "On Hit / Attack Damage Ratio",
+          "old_value": "50%",
+          "new_value": "67%",
+          "delta_value": 17.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bard",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "80 / 120 / 160 / 200 / 240 (+80% AP)",
+          "new_value": "80 / 125 / 170 / 215 / 260 (+100% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ezreal",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "80 / 135 / 190 / 245 / 300 (+100% bonus AD) (+90% AP)",
+          "new_value": "80 / 135 / 190 / 245 / 300 (+115% bonus AD) (+100% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Champion Damage",
+          "old_value": "350 / 550 / 750 (+100% bonus AD) (+110% AP)",
+          "new_value": "350 / 600 / 850 (+110% bonus AD) (+120% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galio",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Shield Amount (Also affects R)",
+          "old_value": "7.5 / 9 / 10.5 / 12 / 13.5% of his Max HP",
+          "new_value": "8 / 11 / 14 / 17 / 20% of his Max HP",
+          "delta_value": 0.5,
+          "direction": "buff",
+          "tags": [
+            "sustain",
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gnar",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Mini Damage",
+          "old_value": "5 / 45 / 85 / 125 / 165 (+125% AD)",
+          "new_value": "5 / 45 / 85 / 125 / 165 (+135% AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Mega Damage",
+          "old_value": "45 / 90 / 135 / 180 / 225 (+140% AD)",
+          "new_value": "45 / 90 / 135 / 180 / 225 (+150% AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K'Sante",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Mana",
+          "old_value": "45 / 50 / 55 / 60 / 65",
+          "new_value": 45,
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Base Damage",
+          "old_value": "45 / 75 / 105 / 135 / 165",
+          "new_value": "45 / 85 / 125 / 165 / 205",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "All Out Charge Time Damage Increase",
+          "old_value": "10 / 27.5 / 45 / 62.5 / 80% damage",
+          "new_value": "10 / 26.25 / 42.5 / 58.75 / 75% damage",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LeBlanc",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "scaling",
+          "stat_name": "Ability Power Ratio (Both Initial and Mark)",
+          "old_value": "40% AP",
+          "new_value": "35% AP",
+          "delta_value": -5.0,
+          "direction": "nerf",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Master Yi",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "20 / 40 / 60 / 80 / 100 (+70% AD)",
+          "new_value": "20 / 40 / 60 / 80 / 100 (+60% AD)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Maximum Single Target Damage",
+          "old_value": "35 / 70 / 105 / 140 / 175 (+122.5% AD)",
+          "new_value": "35 / 70 / 105 / 140 / 175 (+105% AD) . Reminder that this can also Critically Strike for bonus damage.",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mel",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Subsequent Bolt Damage",
+          "old_value": "5 / 10 / 15 / 20 / 25 (+8% AP)",
+          "new_value": "6 / 11 / 16 / 21 / 26 (+9% AP)",
+          "delta_value": 1.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "damage",
+          "stat_name": "Maximum Damage",
+          "old_value": "85 / 120 / 165 / 220 / 285 (+65 / 73 / 81 / 89 / 97% AP)",
+          "new_value": "90 / 126 / 172 / 228 / 294 (+70 / 79 / 88 / 97 / 106% AP)",
+          "delta_value": 5.0,
+          "direction": "buff",
+          "tags": [
+            "burst"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Shield",
+          "old_value": "50 / 80 / 110 / 140 / 170 (+50% AP)",
+          "new_value": "50 / 90 / 130 / 170 / 210 (+50% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "sustain"
+          ]
+        },
+        {
+          "category": "mechanic",
+          "stat_name": "Retaliation",
+          "old_value": "35 / 40 / 45 / 50 / 55 (+10% AP)",
+          "new_value": "35 / 45 / 55 / 65 / 75 (+10% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Syndra",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "base_stat",
+          "stat_name": "Mana Cost",
+          "old_value": 50,
+          "new_value": 60,
+          "delta_value": 10.0,
+          "direction": "nerf",
+          "tags": [
+            "mana"
+          ]
+        },
+        {
+          "category": "cooldown",
+          "stat_name": "Cooldown",
+          "old_value": 15,
+          "new_value": "17 / 16.5 / 16 / 15.5 / 15",
+          "delta_value": 2.0,
+          "direction": "nerf",
+          "tags": [
+            "cooldown"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vel'Koz",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Total Damage",
+          "old_value": "450 / 700 / 925",
+          "new_value": "450 / 700 / 950",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vi",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Damage",
+          "old_value": "10 / 30 / 50 / 70 / 90 (+110% AD) (+100% AP)",
+          "new_value": "10 / 35 / 60 / 85 / 110 (+110% AD) (+100% AP)",
+          "delta_value": 0.0,
+          "direction": "adjustment",
+          "tags": [
+            "burst"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Voltaic Cyclosword",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Firmament Unique",
+      "entity_type": "item",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "damage",
+          "stat_name": "Bonus Damage",
+          "old_value": "[9% || 7%] target's current hp",
+          "new_value": "[8% || 6%] target's current hp",
+          "delta_value": -1.0,
+          "direction": "nerf",
+          "tags": [
+            "burst",
+            "durability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Headliners",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": [
+        {
+          "category": "mechanic",
+          "stat_name": "Bonus Experience",
+          "old_value": "30%",
+          "new_value": "60%",
+          "delta_value": 30.0,
+          "direction": "buff",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Arena",
+      "entity_type": "champion",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "Replay Download Limit",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    },
+    {
+      "name": "DJ Sona Interactive Music",
+      "entity_type": "system",
+      "primary_role": null,
+      "changes": []
+    }
+  ]
+}

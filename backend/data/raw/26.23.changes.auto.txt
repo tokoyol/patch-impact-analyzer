@@ -1,0 +1,115 @@
+[champion] Annie
+  Annie has been underperforming a bit for a while now for the average player, so we're looking to give a little more fire-power and also help support her burning Tibbers build.
+  R - Summon: Tibbers
+  Tibbers Health : 1150 - 3500 (Scaling with Champion Level) (+50% AP) ⇒ 1275 - 4000 (Scaling with Champion Level) (+50% AP) (+150% Bonus HP)
+  Tibbers Aura Damage per Second : 8 / 12 / 16 (+4% AP) ⇒ 10 / 15 / 20 (+4% AP)
+  Tibbers Attack Damage : 30 / 45 / 60 (+10% AP) ⇒ 30 / 50 / 70 (+10% AP)
+
+[champion] Azir
+  Hello again, bird gang. We've been keeping an eye on Azir's performance as he shifts from PTA to Lethal Tempo usage. His buffs from 26.21 landed a little lower than expected, so we're giving him a little more love. Note that the attack range increase does not impact his attack range with soldiers—only when he's stuck with his own basic attacks!
+  Base Stats
+  Attack Range : 525 ⇒ 550
+  W - Arise!
+  On Hit / Attack Damage Ratio : 50% ⇒ 67%
+
+[champion] Bard
+  Bard has been in a pretty weak state after pro focused nerfs earlier this year, and has stopped building AP entirely. So, we're giving him a little boost to his Q base damage and ratio.
+  Q - Cosmic Binding
+  Damage : 80 / 120 / 160 / 200 / 240 (+80% AP) ⇒ 80 / 125 / 170 / 215 / 260 (+100% AP)
+
+[champion] Ezreal
+  Ezreal has been underperforming at most ranks this entire year, despite still being very meta in pro play. Now that we are in the post pro play season, we're giving him a few buffs to help him succeed more in your games at home.
+  W - Essence Flux
+  Damage : 80 / 135 / 190 / 245 / 300 (+100% bonus AD) (+90% AP) ⇒ 80 / 135 / 190 / 245 / 300 (+115% bonus AD) (+100% AP)
+  R - Trueshot Barrage
+  Champion Damage : 350 / 550 / 750 (+100% bonus AD) (+110% AP) ⇒ 350 / 600 / 850 (+110% bonus AD) (+120% AP)
+
+[champion] Galio
+  Galio's been a bit weak lately, and we want to take the time to buff him, especially to help out his weaker AP bruiser-y builds rather than only helping his current heavy AP one.
+  W - Shield of Durand
+  Shield Amount (Also affects R) : 7.5 / 9 / 10.5 / 12 / 13.5% of his Max HP ⇒ 8 / 11 / 14 / 17 / 20% of his Max HP
+
+[champion] Gnar
+  Like Ezreal, Gnar may be a top pick for pros, but he hasn't been performing as well in the rest of skill brackets, so we're giving his throwing arm a buff to give him a helping hand.
+  Q - Boomerang Throw
+  / Boulder Toss
+  Mini Damage : 5 / 45 / 85 / 125 / 165 (+125% AD) ⇒ 5 / 45 / 85 / 125 / 165 (+135% AD)
+  Mega Damage : 45 / 90 / 135 / 180 / 225 (+140% AD) ⇒ 45 / 90 / 135 / 180 / 225 (+150% AD)
+
+[champion] K'Sante
+  K'Sante is another staple in pro play at Worlds, but he isn't nearly as performant for everyone else, especially in late game where he falls off a cliff unlike most tanks.
+  W - Path Maker
+  Mana : 45 / 50 / 55 / 60 / 65 ⇒ 45
+  Base Damage : 45 / 75 / 105 / 135 / 165 ⇒ 45 / 85 / 125 / 165 / 205
+  All Out Charge Time Damage Increase : 10 / 27.5 / 45 / 62.5 / 80% damage ⇒ 10 / 26.25 / 42.5 / 58.75 / 75% damage
+
+[champion] LeBlanc
+  LeBlanc's damage is sitting a little too high, especially on her very dependable Q, so we're tamping down her scaling ratio to make her less oppressive, especially when snowballing.
+  Q - Sigil of Malice
+  Ability Power Ratio (Both Initial and Mark) : 40% AP ⇒ 35% AP
+
+[champion] Master Yi
+  We've been keeping an eye on Master Yi for a few patches as the buffs, his Q Cooldown Refund, QoL adjustments, and jungle meta changes have settled. We think he's still a bit strong, and are tapping him down in a way that should mostly impact his crit build which has become his dominant play style, rather than his on-hit.
+  Q - Alpha Strike
+  Damage : 20 / 40 / 60 / 80 / 100 (+70% AD) ⇒ 20 / 40 / 60 / 80 / 100 (+60% AD)
+  Maximum Single Target Damage : 35 / 70 / 105 / 140 / 175 (+122.5% AD) ⇒ 35 / 70 / 105 / 140 / 175 (+105% AD) . Reminder that this can also Critically Strike for bonus damage.
+
+[champion] Mel
+  Mel's rework has landed directionally as we hoped as a moderate buff without affecting her ban rate. She's still a bit weaker than a standard champion and could use a little more firepower, so we're giving a little more strength to her Q and W.
+  Q - Radiant Barrage
+  Subsequent Bolt Damage : 5 / 10 / 15 / 20 / 25 (+8% AP) ⇒ 6 / 11 / 16 / 21 / 26 (+9% AP)
+  Maximum Damage : 85 / 120 / 165 / 220 / 285 (+65 / 73 / 81 / 89 / 97% AP) ⇒ 90 / 126 / 172 / 228 / 294 (+70 / 79 / 88 / 97 / 106% AP)
+  W - Rebuttal
+  Shield : 50 / 80 / 110 / 140 / 170 (+50% AP) ⇒ 50 / 90 / 130 / 170 / 210 (+50% AP)
+  Retaliation : 35 / 40 / 45 / 50 / 55 (+10% AP) ⇒ 35 / 45 / 55 / 65 / 75 (+10% AP)
+
+[champion] Syndra
+  Syndra's stun feels a bit too available, so we're making it both more costly and higher cooldown early. These changes are also designed to make sure we're not pushing her into further reliance on high haste builds, and curb the ability to avoid mana investment.
+  E - Scatter the Weak
+  Mana Cost : 50 ⇒ 60
+  Cooldown : 15 ⇒ 17 / 16.5 / 16 / 15.5 / 15
+
+[champion] Vel'Koz
+  We made a small error in Vel'Koz's math. He is very displeased with us. This won't have any realistic impact on his power level.
+  R - Life Form Disintegration Ray
+  Total Damage : 450 / 700 / 925 ⇒ 450 / 700 / 950
+
+[champion] Vi
+  Now that the pro season is over, we want to give Vi a little more strength to boost her numbers in the rest of the ladder.
+  E - Relentless Force
+  Damage : 10 / 30 / 50 / 70 / 90 (+110% AD) (+100% AP) ⇒ 10 / 35 / 60 / 85 / 110 (+110% AD) (+100% AP)
+
+[item] Voltaic Cyclosword
+  Voltaic has been a bit too dominant as both an all-in and a poke lethality item. All-inning power is of higher importance to assassin functionality than the raw poke it's providing, so we're tuning down its trigger damage.
+
+[item] Firmament Unique
+  Bonus Damage : [9% || 7%] target's current hp ⇒ [8% || 6%] target's current hp
+
+[system] Headliners
+  NEW Arcade
+  Collect Tokens by getting Takedowns. Cash in 4 Tokens to revive while dead.
+  NEW Debonair
+  Augments grant additional gold.
+  NEW La Ilusion
+  Allies drop a candle on death. Pick it up to shield yourself and nearby allies.
+  NEW Maestro
+  Allows you to choose from 4 Augments.
+  True Damage
+  Prismatic Anvil : Capped at 1 per team per game
+  Superfans
+  Bonus Experience : 30% ⇒ 60%
+
+[champion] Arena
+  We have a set of balance changes coming to Arena this patch as well, nerfing some of the strongest or most meta dominant champions, and buffing weaker ones and alternative play options (like AP Bel'veth and Tristana or Q Nuke Lulu)! We've also changed up some of the items to make sure that those of you interested in theorycrafting unique builds have some perplexing new options!
+
+[system] Replay Download Limit
+  The replay download limit has been changed from 10 per hour to 50 per day. A few patches ago we instituted a download limit on replays to prevent large-scale abuse of downloaded replays by bad actors using vibecoded apps to scrape thousands upon thousands of replays. We opted for a time-based limit to still allow creators to make content, while preventing mass exploitative downloads. In order to make replays more accessible for community members that need them while still reducing risk to game integrity, we're shifting to a daily limit.
+
+[system] DJ Sona Interactive Music
+  We're updating DJ Sona's interactive music to get it more in-line with her original release. The music implementation from the original 2015 version was very resource intensive, and wasn't sustainable long-term. Which is why we released an optimization in 2018. But, since then we've made a variety of changes to how we implement music systems in League, and we've improved our optimization methods. Along with the Mythic Variant release, we're updating existing DJ Sona that, while not a 1:1 recreation of the original release, captures the intentions of the original music system. This will add the following features:
+  With each use of Sona's ability, the music will respond by "unlocking" an additional layer, building towards a full track.
+  Upon death, these layers will reset and go away. If you fire off your abilities again, you will build the tracks back up.
+  Upon using your R at levels 6, 11, and 16, your music changes state to play higher intensity playlists.
+  The interactive layers still persist across all levels.
+  We've also fixed the HUD mute and unmute button behavior that had been unreliable and unresponsive to work in similar manners with any other champions with mute-able music.
+  We're excited to share that this time, we're collaborating with a renowned American electronic music producer and DJ: underscores to bring Sona to the stage collaborating with True Damage, KDA, and Heartsteel.
